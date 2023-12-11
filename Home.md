@@ -8,6 +8,8 @@ Welcome to the glossAPI wiki!
 
 ▶️ Διαβάστε τον [Οδικό Χάρτη](https://github.com/eellak/glossAPI/wiki/%CE%9F%CE%B4%CE%B9%CE%BA%CF%8C%CF%82-%CF%87%CE%AC%CF%81%CF%84%CE%B7%CF%82)
 
+:arrow_right: Υποβάλλετε Πηγές για να ενταχθούν στην καταγραφή
+
 # Συνεισφέροντας
 
 Αξιολογούμε τις διάφορες πηγές που έχουν καταγραφεί ως προς:
