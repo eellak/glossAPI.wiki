@@ -14,7 +14,7 @@ Welcome to the glossAPI wiki!
 
 ## Συνεισφέροντας Κώδικα
 
-Συμβουλευτείτε τον [οδηγό](https://github.com/eellak/glossAPI/wiki/) για τα προγράμματα επεξεργασίας
+Συμβουλευτείτε τον [οδηγό](https://github.com/eellak/glossAPI/wiki/Guide-to-Scripts-%7C-%CE%9F%CE%B4%CE%B7%CE%B3%CF%8C%CF%82-%CE%B3%CE%B9%CE%B1-%CF%80%CF%81%CE%BF%CE%B3%CF%81%CE%AC%CE%BC%CE%BC%CE%B1%CF%84%CE%B1-%CE%B5%CF%80%CE%B5%CE%BE%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%CF%82) για τα προγράμματα επεξεργασίας
 
 ## Συνεισφέροντας στην Απογραφή
 
