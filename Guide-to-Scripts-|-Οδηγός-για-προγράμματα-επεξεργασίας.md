@@ -1,5 +1,9 @@
 # Guide to Scripts | Οδηγός για προγράμματα επεξεργασίας
 
+This guide covers the contents of the `scripts/` directory.
+
+Αυτός ο οδηγός καλύπτει τα περιεχόμενα του φακέλου `scripts/` μόνο.
+
 <table>
 <thead>
 <tr><th>File</th><th>Exlanation</th></tr></thead>
